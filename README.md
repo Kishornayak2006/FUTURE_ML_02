@@ -9,7 +9,7 @@ The system uses Natural Language Processing (NLP) techniques along with a Logist
 
 ## 🌐 Live Application  
 
-🔗 Try the dashboard here:  
+🔗 Try the dashboard here:  futureml--02.streamlit.app
 
 ---
 
